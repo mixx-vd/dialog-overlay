@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link type="text/css" rel="stylesheet" href="style.css"/>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Переключатель цвета</title>
+        <style>
+            body {
+                  margin: 0;
+                        height: 100vh;
+                              display: flex;
+                                    flex-direction: column;
+                                          align-items: center;
+                                                justify-content: center;
+                                                      gap: 24px;
+                                                            font-family: sans-serif;
+                                                                  background: #1a1a1a;
+                                                                      }
+
+                                                                          #square {
+                                                                                width: 120px;
+                                                                                      height: 120px;
+                                                                                            background: red;
+                                                                                                  border-radius: 8px;
+                                                                                                        transition: background 0.15s ease;
+                                                                                                            }
+
+                                                                                                                #toggleBtn {
+                                                                                                                      padding: 14px 28px;
+                                                                                                                            font-size: 18px;
+                                                                                                                                  border: none;
+                                                                                                                                        border-radius: 8px;
+                                                                                                                                              background: #333;
+                                                                                                                                                    color: #fff;
+                                                                                                                                                          cursor: pointer;
+                                                                                                                                                              }
+
+                                                                                                                                                                  #toggleBtn:active {
+                                                                                                                                                                        transform: scale(0.97);
+                                                                                                                                                                            }
+                                                                                                                                                                              </style>
+                                                                                                                                                                              </head>
+                                                                                                                                                                              <body>
+                                                                                                                                                                                <div id="square"></div>
+                                                                                                                                                                                  <button id="toggleBtn">Переключить цвет</button>
+
+                                                                                                                                                                                    <script>
+                                                                                                                                                                                        const square = document.getElementById('square');
+                                                                                                                                                                                            const btn = document.getElementById('toggleBtn');
+
+                                                                                                                                                                                                let isGreen = false;
+
+                                                                                                                                                                                                    btn.addEventListener('click', () => {
+                                                                                                                                                                                                          isGreen = !isGreen;
+                                                                                                                                                                                                                square.style.background = isGreen ? 'green' : 'red';
+                                                                                                                                                                                                                    });
+                                                                                                                                                                                                                      </script>
+                                                                                                                                                                                                                          <script type="module" src="script.js"></script>
+  </body>
+                                                                                                                                                                                                                      </html>
